@@ -1,0 +1,516 @@
+symbol,name,kind,industry,token,source
+NIFTY 50,Nifty 50,benchmark,Index,256265,daily
+NIFTY 500,Nifty 500,broad,Index,268041,daily
+NIFTY NEXT 50,Nifty Next 50,broad,Index,270857,daily
+NIFTY MIDCAP 100,Nifty Midcap 100,broad,Index,256777,daily
+NIFTY SMLCAP 100,Nifty Smallcap 100,broad,Index,267017,daily
+NIFTY AUTO,Auto,sector,Index,263433,daily
+NIFTY BANK,Bank,sector,Index,260105,daily
+NIFTY PVT BANK,Private Bank,sector,Index,271113,daily
+NIFTY PSU BANK,PSU Bank,sector,Index,262921,daily
+NIFTY FIN SERVICE,Financial Services,sector,Index,257801,daily
+NIFTY CAPITAL MKT,Capital Markets,sector,Index,414473,daily
+NIFTY FMCG,FMCG,sector,Index,261897,daily
+NIFTY IT,IT,sector,Index,259849,daily
+NIFTY MEDIA,Media,sector,Index,263945,daily
+NIFTY METAL,Metal,sector,Index,263689,daily
+NIFTY PHARMA,Pharma,sector,Index,262409,daily
+NIFTY HEALTHCARE,Healthcare,sector,Index,288521,daily
+NIFTY REALTY,Realty,sector,Index,261129,daily
+NIFTY ENERGY,Energy,sector,Index,261641,daily
+NIFTY OIL AND GAS,Oil and Gas,sector,Index,289033,daily
+NIFTY INFRA,Infrastructure,sector,Index,261385,daily
+NIFTY CONSR DURBL,Consumer Durables,sector,Index,288777,daily
+NIFTY CPSE,CPSE,sector,Index,268297,daily
+NIFTY IND DEFENCE,Defence,sector,Index,413961,daily
+360ONE,360ONE,stock,Financial Services,3343617,daily
+ABB,ABB,stock,Capital Goods,3329,daily
+ACC,ACC,stock,Construction Materials,5633,daily
+ACMESOLAR,ACMESOLAR,stock,Power,6927617,daily
+AIAENG,AIAENG,stock,Capital Goods,3350017,daily
+APLAPOLLO,APLAPOLLO,stock,Capital Goods,6599681,daily
+AUBANK,AUBANK,stock,Financial Services,5436929,daily
+AWL,AWL,stock,Fast Moving Consumer Goods,2076161,daily
+AADHARHFC,AADHARHFC,stock,Financial Services,6074625,daily
+AARTIIND,AARTIIND,stock,Chemicals,1793,daily
+AAVAS,AAVAS,stock,Financial Services,1378561,daily
+ABBOTINDIA,ABBOTINDIA,stock,Healthcare,4583169,daily
+ACE,ACE,stock,Capital Goods,3478273,daily
+ACUTAAS,ACUTAAS,stock,Healthcare,1427969,daily
+ADANIENSOL,ADANIENSOL,stock,Power,2615553,daily
+ADANIENT,ADANIENT,stock,Metals & Mining,6401,daily
+ADANIGREEN,ADANIGREEN,stock,Power,912129,daily
+ADANIPORTS,ADANIPORTS,stock,Services,3861249,daily
+ADANIPOWER,ADANIPOWER,stock,Power,4451329,daily
+ATGL,ATGL,stock,Oil Gas & Consumable Fuels,1552897,daily
+ABCAPITAL,ABCAPITAL,stock,Financial Services,5533185,daily
+ABREL,ABREL,stock,Realty,160001,daily
+ABSLAMC,ABSLAMC,stock,Financial Services,1540609,daily
+CPPLUS,CPPLUS,stock,Capital Goods,194267649,hourly
+AEGISLOG,AEGISLOG,stock,Oil Gas & Consumable Fuels,10241,daily
+AEGISVOPAK,AEGISVOPAK,stock,Oil Gas & Consumable Fuels,193878017,hourly
+AETHER,AETHER,stock,Chemicals,2511361,daily
+AFCONS,AFCONS,stock,Construction,6650113,daily
+AFFLE,AFFLE,stock,Information Technology,2903809,daily
+AJANTPHARM,AJANTPHARM,stock,Healthcare,2079745,daily
+ALKEM,ALKEM,stock,Healthcare,2995969,daily
+ABDL,ABDL,stock,Fast Moving Consumer Goods,6222849,daily
+ARE&M,ARE&M,stock,Automobile and Auto Components,25601,daily
+AMBER,AMBER,stock,Consumer Durables,303361,daily
+AMBUJACEM,AMBUJACEM,stock,Construction Materials,325121,daily
+ANANDRATHI,ANANDRATHI,stock,Financial Services,1829121,daily
+ANANTRAJ,ANANTRAJ,stock,Realty,3486721,daily
+ANGELONE,ANGELONE,stock,Financial Services,82945,daily
+ANTHEM,ANTHEM,stock,Healthcare,194018561,hourly
+ANURAS,ANURAS,stock,Chemicals,724225,daily
+APARINDS,APARINDS,stock,Capital Goods,2941697,daily
+APOLLOHOSP,APOLLOHOSP,stock,Healthcare,40193,daily
+APOLLOTYRE,APOLLOTYRE,stock,Automobile and Auto Components,41729,daily
+APTUS,APTUS,stock,Financial Services,1391361,daily
+ASAHIINDIA,ASAHIINDIA,stock,Automobile and Auto Components,1376769,daily
+ASHOKLEY,ASHOKLEY,stock,Capital Goods,54273,daily
+ASIANPAINT,ASIANPAINT,stock,Consumer Durables,60417,daily
+ASTERDM,ASTERDM,stock,Healthcare,386049,daily
+ASTRAL,ASTRAL,stock,Capital Goods,3691009,daily
+ATHERENERG,ATHERENERG,stock,Automobile and Auto Components,193957121,hourly
+ATUL,ATUL,stock,Chemicals,67329,daily
+AUROPHARMA,AUROPHARMA,stock,Healthcare,70401,daily
+AIIL,AIIL,stock,Financial Services,6029569,daily
+AVANTIFEED,AVANTIFEED,stock,Fast Moving Consumer Goods,2031617,daily
+DMART,DMART,stock,Consumer Services,5097729,daily
+AXISBANK,AXISBANK,stock,Financial Services,1510401,daily
+AZAD,AZAD,stock,Capital Goods,5351681,daily
+BEML,BEML,stock,Capital Goods,101121,daily
+BLS,BLS,stock,Consumer Services,4423425,daily
+BSE,BSE,stock,Financial Services,5013761,daily
+BAJAJ-AUTO,BAJAJ-AUTO,stock,Automobile and Auto Components,4267265,daily
+BAJFINANCE,BAJFINANCE,stock,Financial Services,81153,daily
+BAJAJFINSV,BAJAJFINSV,stock,Financial Services,4268801,daily
+BAJAJHLDNG,BAJAJHLDNG,stock,Financial Services,78081,daily
+BAJAJHFL,BAJAJHFL,stock,Financial Services,6469121,daily
+BALKRISIND,BALKRISIND,stock,Automobile and Auto Components,85761,daily
+BALRAMCHIN,BALRAMCHIN,stock,Fast Moving Consumer Goods,87297,daily
+BANDHANBNK,BANDHANBNK,stock,Financial Services,579329,daily
+BANKBARODA,BANKBARODA,stock,Financial Services,1195009,daily
+BANKINDIA,BANKINDIA,stock,Financial Services,1214721,daily
+MAHABANK,MAHABANK,stock,Financial Services,2912513,daily
+BATAINDIA,BATAINDIA,stock,Consumer Durables,94977,daily
+BELRISE,BELRISE,stock,Automobile and Auto Components,193818113,hourly
+BERGEPAINT,BERGEPAINT,stock,Consumer Durables,103425,daily
+BHARATCOAL,BHARATCOAL,stock,Oil Gas & Consumable Fuels,194745857,hourly
+BDL,BDL,stock,Capital Goods,548865,daily
+BEL,BEL,stock,Capital Goods,98049,daily
+BHARATFORG,BHARATFORG,stock,Automobile and Auto Components,108033,daily
+BHEL,BHEL,stock,Capital Goods,112129,daily
+BPCL,BPCL,stock,Oil Gas & Consumable Fuels,134657,daily
+BHARTIARTL,BHARTIARTL,stock,Telecommunication,2714625,daily
+BHARTIHEXA,BHARTIHEXA,stock,Telecommunication,6013185,daily
+GROWW,GROWW,stock,Financial Services,194510337,hourly
+BIOCON,BIOCON,stock,Healthcare,2911489,daily
+BSOFT,BSOFT,stock,Information Technology,1790465,daily
+BBOX,BBOX,stock,Information Technology,879361,daily
+BLUESTARCO,BLUESTARCO,stock,Consumer Durables,2127617,daily
+BOSCHLTD,BOSCHLTD,stock,Automobile and Auto Components,558337,daily
+FIRSTCRY,FIRSTCRY,stock,Consumer Services,6352385,daily
+BRIGADE,BRIGADE,stock,Realty,3887105,daily
+BRITANNIA,BRITANNIA,stock,Fast Moving Consumer Goods,140033,daily
+CCL,CCL,stock,Fast Moving Consumer Goods,2931713,daily
+CESC,CESC,stock,Power,160769,daily
+CGPOWER,CGPOWER,stock,Capital Goods,194561,daily
+CIEINDIA,CIEINDIA,stock,Automobile and Auto Components,3823873,daily
+CRISIL,CRISIL,stock,Financial Services,193793,daily
+CANFINHOME,CANFINHOME,stock,Financial Services,149249,daily
+CANBK,CANBK,stock,Financial Services,2763265,daily
+CANHLIFE,CANHLIFE,stock,Financial Services,194426113,hourly
+CAPLIPOINT,CAPLIPOINT,stock,Healthcare,999937,daily
+CGCL,CGCL,stock,Financial Services,5204225,daily
+CARBORUNIV,CARBORUNIV,stock,Capital Goods,152321,daily
+CARTRADE,CARTRADE,stock,Consumer Services,1384193,daily
+CASTROLIND,CASTROLIND,stock,Oil Gas & Consumable Fuels,320001,daily
+CEATLTD,CEATLTD,stock,Automobile and Auto Components,3905025,daily
+CEMPRO,CEMPRO,stock,Construction,1439233,daily
+CENTRALBK,CENTRALBK,stock,Financial Services,3812865,daily
+CDSL,CDSL,stock,Financial Services,5420545,daily
+CMPDI,CMPDI,stock,Services,194964737,hourly
+CHAMBLFERT,CHAMBLFERT,stock,Chemicals,163073,daily
+CHENNPETRO,CHENNPETRO,stock,Oil Gas & Consumable Fuels,524545,daily
+CHOICEIN,CHOICEIN,stock,Financial Services,2269697,daily
+CHOLAHLDNG,CHOLAHLDNG,stock,Financial Services,5565441,daily
+CHOLAFIN,CHOLAFIN,stock,Financial Services,175361,daily
+CIPLA,CIPLA,stock,Healthcare,177665,daily
+CUB,CUB,stock,Financial Services,1459457,daily
+CLEANMAX,CLEANMAX,stock,Power,194606849,hourly
+CLEAN,CLEAN,stock,Chemicals,1292545,daily
+COALINDIA,COALINDIA,stock,Oil Gas & Consumable Fuels,5215745,daily
+COCHINSHIP,COCHINSHIP,stock,Capital Goods,5506049,daily
+COFORGE,COFORGE,stock,Information Technology,2955009,daily
+COHANCE,COHANCE,stock,Healthcare,4593921,daily
+COLPAL,COLPAL,stock,Fast Moving Consumer Goods,3876097,daily
+CAMS,CAMS,stock,Financial Services,87553,daily
+CONCORDBIO,CONCORDBIO,stock,Healthcare,4623361,daily
+CONCOR,CONCOR,stock,Services,1215745,daily
+COROMANDEL,COROMANDEL,stock,Chemicals,189185,daily
+CRAFTSMAN,CRAFTSMAN,stock,Automobile and Auto Components,730625,daily
+CREDITACC,CREDITACC,stock,Financial Services,1131777,daily
+CROMPTON,CROMPTON,stock,Consumer Durables,4376065,daily
+CUMMINSIND,CUMMINSIND,stock,Capital Goods,486657,daily
+CUPID,CUPID,stock,Fast Moving Consumer Goods,4741121,daily
+CYIENT,CYIENT,stock,Information Technology,1471489,daily
+DLF,DLF,stock,Realty,3771393,daily
+DOMS,DOMS,stock,Fast Moving Consumer Goods,5261057,daily
+DABUR,DABUR,stock,Fast Moving Consumer Goods,197633,daily
+DALBHARAT,DALBHARAT,stock,Construction Materials,2067201,daily
+DATAPATTNS,DATAPATTNS,stock,Capital Goods,1883649,daily
+DEEPAKFERT,DEEPAKFERT,stock,Chemicals,211713,daily
+DEEPAKNTR,DEEPAKNTR,stock,Chemicals,5105409,daily
+DELHIVERY,DELHIVERY,stock,Services,2457345,daily
+DEVYANI,DEVYANI,stock,Consumer Services,1375489,daily
+DIVISLAB,DIVISLAB,stock,Healthcare,2800641,daily
+DIXON,DIXON,stock,Consumer Durables,5552641,daily
+LALPATHLAB,LALPATHLAB,stock,Healthcare,2983425,daily
+DRREDDY,DRREDDY,stock,Healthcare,225537,daily
+EIDPARRY,EIDPARRY,stock,Fast Moving Consumer Goods,234497,daily
+EIHOTEL,EIHOTEL,stock,Consumer Services,235265,daily
+EICHERMOT,EICHERMOT,stock,Automobile and Auto Components,232961,daily
+ELECON,ELECON,stock,Capital Goods,3492609,daily
+ELGIEQUIP,ELGIEQUIP,stock,Capital Goods,239873,daily
+EMAMILTD,EMAMILTD,stock,Fast Moving Consumer Goods,3460353,daily
+EMCURE,EMCURE,stock,Healthcare,6245889,daily
+EMMVEE,EMMVEE,stock,Capital Goods,194490369,hourly
+ENDURANCE,ENDURANCE,stock,Automobile and Auto Components,4818433,daily
+ENGINERSIN,ENGINERSIN,stock,Construction,1256193,daily
+ESCORTS,ESCORTS,stock,Capital Goods,245249,daily
+ETERNAL,ETERNAL,stock,Consumer Services,1304833,daily
+EXIDEIND,EXIDEIND,stock,Automobile and Auto Components,173057,daily
+NYKAA,NYKAA,stock,Consumer Services,1675521,daily
+FEDERALBNK,FEDERALBNK,stock,Financial Services,261889,daily
+FACT,FACT,stock,Chemicals,258049,daily
+FINCABLES,FINCABLES,stock,Capital Goods,265729,daily
+FSL,FSL,stock,Services,3661825,daily
+FIVESTAR,FIVESTAR,stock,Financial Services,3080193,daily
+FORCEMOT,FORCEMOT,stock,Automobile and Auto Components,2962689,daily
+FORTIS,FORTIS,stock,Healthcare,3735553,daily
+FRACTAL,FRACTAL,stock,Information Technology,194806017,hourly
+GAIL,GAIL,stock,Oil Gas & Consumable Fuels,1207553,daily
+GVT&D,GVT&D,stock,Capital Goods,4296449,daily
+GMRAIRPORT,GMRAIRPORT,stock,Services,3463169,daily
+GABRIEL,GABRIEL,stock,Automobile and Auto Components,277761,daily
+GALLANTT,GALLANTT,stock,Capital Goods,3414273,daily
+GRSE,GRSE,stock,Capital Goods,1401601,daily
+GICRE,GICRE,stock,Financial Services,70913,daily
+GILLETTE,GILLETTE,stock,Fast Moving Consumer Goods,403457,daily
+GLAND,GLAND,stock,Healthcare,303617,daily
+GLAXO,GLAXO,stock,Healthcare,295169,daily
+GLENMARK,GLENMARK,stock,Healthcare,1895937,daily
+MEDANTA,MEDANTA,stock,Healthcare,3060737,daily
+GPIL,GPIL,stock,Capital Goods,3432705,daily
+GODFRYPHLP,GODFRYPHLP,stock,Fast Moving Consumer Goods,302337,daily
+GODREJCP,GODREJCP,stock,Fast Moving Consumer Goods,2585345,daily
+GODREJIND,GODREJIND,stock,Diversified,2796801,daily
+GODREJPROP,GODREJPROP,stock,Realty,4576001,daily
+GRANULES,GRANULES,stock,Healthcare,3039233,daily
+GRAPHITE,GRAPHITE,stock,Capital Goods,151553,daily
+GRASIM,GRASIM,stock,Construction Materials,315393,daily
+GRAVITA,GRAVITA,stock,Metals & Mining,5256705,daily
+GESHIP,GESHIP,stock,Services,3526657,daily
+FLUOROCHEM,FLUOROCHEM,stock,Chemicals,3520001,daily
+GMDCLTD,GMDCLTD,stock,Metals & Mining,1332225,daily
+HBLENGINE,HBLENGINE,stock,Capital Goods,3575297,daily
+HCLTECH,HCLTECH,stock,Information Technology,1850625,daily
+HDBFS,HDBFS,stock,Financial Services,193989633,hourly
+HDFCAMC,HDFCAMC,stock,Financial Services,1086465,daily
+HDFCBANK,HDFCBANK,stock,Financial Services,341249,daily
+HDFCLIFE,HDFCLIFE,stock,Financial Services,119553,daily
+HEGAM,HEGAM,stock,Capital Goods,342017,daily
+HFCL,HFCL,stock,Telecommunication,5619457,daily
+HAVELLS,HAVELLS,stock,Consumer Durables,2513665,daily
+HEROMOTOCO,HEROMOTOCO,stock,Automobile and Auto Components,345089,daily
+HEXT,HEXT,stock,Information Technology,7594497,daily
+HSCL,HSCL,stock,Chemicals,3669505,daily
+HINDALCO,HINDALCO,stock,Metals & Mining,348929,daily
+HAL,HAL,stock,Capital Goods,589569,daily
+HINDCOPPER,HINDCOPPER,stock,Metals & Mining,4592385,daily
+HINDPETRO,HINDPETRO,stock,Oil Gas & Consumable Fuels,359937,daily
+HINDUNILVR,HINDUNILVR,stock,Fast Moving Consumer Goods,356865,daily
+HINDZINC,HINDZINC,stock,Metals & Mining,364545,daily
+POWERINDIA,POWERINDIA,stock,Capital Goods,4724993,daily
+HOMEFIRST,HOMEFIRST,stock,Financial Services,526337,daily
+HONASA,HONASA,stock,Fast Moving Consumer Goods,5072129,daily
+HONAUT,HONAUT,stock,Capital Goods,874753,daily
+HUDCO,HUDCO,stock,Financial Services,5331201,daily
+HYUNDAI,HYUNDAI,stock,Automobile and Auto Components,6616065,daily
+ICICIBANK,ICICIBANK,stock,Financial Services,1270529,daily
+ICICILIFE,ICICILIFE,stock,Financial Services,4774913,daily
+ICICIGI,ICICIGI,stock,Financial Services,5573121,daily
+ICICIAMC,ICICIAMC,stock,Financial Services,194664193,hourly
+IDBI,IDBI,stock,Financial Services,377857,daily
+IDFCFIRSTB,IDFCFIRSTB,stock,Financial Services,2863105,daily
+IFCI,IFCI,stock,Financial Services,381697,daily
+IIFL,IIFL,stock,Financial Services,3023105,daily
+INOXINDIA,INOXINDIA,stock,Capital Goods,5275393,daily
+IRB,IRB,stock,Construction,3920129,daily
+IRCON,IRCON,stock,Construction,1276417,daily
+ITCHOTELS,ITCHOTELS,stock,Consumer Services,7488257,daily
+ITC,ITC,stock,Fast Moving Consumer Goods,424961,daily
+ITI,ITI,stock,Telecommunication,428801,daily
+INDIACEM,INDIACEM,stock,Construction Materials,387841,daily
+INDIAMART,INDIAMART,stock,Consumer Services,2745857,daily
+INDIANB,INDIANB,stock,Financial Services,3663105,daily
+IEX,IEX,stock,Financial Services,56321,daily
+INDHOTEL,INDHOTEL,stock,Consumer Services,387073,daily
+IOC,IOC,stock,Oil Gas & Consumable Fuels,415745,daily
+IOB,IOB,stock,Financial Services,2393089,daily
+IRCTC,IRCTC,stock,Consumer Services,3484417,daily
+IRFC,IRFC,stock,Financial Services,519425,daily
+IREDA,IREDA,stock,Financial Services,5186817,daily
+IGL,IGL,stock,Oil Gas & Consumable Fuels,2883073,daily
+INDUSTOWER,INDUSTOWER,stock,Telecommunication,7458561,daily
+INDUSINDBK,INDUSINDBK,stock,Financial Services,1346049,daily
+NAUKRI,NAUKRI,stock,Consumer Services,3520257,daily
+INFY,INFY,stock,Information Technology,408065,daily
+INOXWIND,INOXWIND,stock,Capital Goods,2010113,daily
+INTELLECT,INTELLECT,stock,Information Technology,1517057,daily
+INDIGO,INDIGO,stock,Services,2865921,daily
+IGIL,IGIL,stock,Services,7264769,daily
+IKS,IKS,stock,Information Technology,7200001,daily
+IPCALAB,IPCALAB,stock,Healthcare,418049,daily
+JKCEMENT,JKCEMENT,stock,Construction Materials,3397121,daily
+JBMA,JBMA,stock,Automobile and Auto Components,2983681,daily
+JKTYRE,JKTYRE,stock,Automobile and Auto Components,3695361,daily
+JMFINANCIL,JMFINANCIL,stock,Financial Services,3491073,daily
+JSWCEMENT,JSWCEMENT,stock,Construction Materials,194165761,hourly
+JSWENERGY,JSWENERGY,stock,Power,4574465,daily
+JSWINFRA,JSWINFRA,stock,Services,4869121,daily
+JSWSTEEL,JSWSTEEL,stock,Metals & Mining,3001089,daily
+JAINREC,JAINREC,stock,Metals & Mining,194366465,hourly
+JPPOWER,JPPOWER,stock,Power,3011329,daily
+J&KBANK,J&KBANK,stock,Financial Services,1442049,daily
+JINDALSAW,JINDALSAW,stock,Capital Goods,774145,daily
+JSL,JSL,stock,Metals & Mining,2876417,daily
+JINDALSTEL,JINDALSTEL,stock,Metals & Mining,1723649,daily
+JIOFIN,JIOFIN,stock,Financial Services,4644609,daily
+JUBLFOOD,JUBLFOOD,stock,Consumer Services,4632577,daily
+JUBLINGREA,JUBLINGREA,stock,Chemicals,712449,daily
+JWL,JWL,stock,Capital Goods,5177345,daily
+JYOTICNC,JYOTICNC,stock,Capital Goods,5461505,daily
+KPRMILL,KPRMILL,stock,Textiles,3817473,daily
+KEI,KEI,stock,Capital Goods,3407361,daily
+KPITTECH,KPITTECH,stock,Information Technology,2478849,daily
+KSB,KSB,stock,Capital Goods,498945,daily
+KAJARIACER,KAJARIACER,stock,Consumer Durables,462849,daily
+KPIL,KPIL,stock,Construction,464385,daily
+KALYANKJIL,KALYANKJIL,stock,Consumer Durables,756481,daily
+KARURVYSYA,KARURVYSYA,stock,Financial Services,470529,daily
+KAYNES,KAYNES,stock,Capital Goods,3095553,daily
+KEC,KEC,stock,Construction,3394561,daily
+KFINTECH,KFINTECH,stock,Financial Services,3419905,daily
+KIRLOSBROS,KIRLOSBROS,stock,Capital Goods,4756737,daily
+KIRLOSENG,KIRLOSENG,stock,Capital Goods,5359617,daily
+KOTAKBANK,KOTAKBANK,stock,Financial Services,492033,daily
+KIMS,KIMS,stock,Healthcare,1240833,daily
+LTF,LTF,stock,Financial Services,6386689,daily
+LTTS,LTTS,stock,Information Technology,4752385,daily
+LGEINDIA,LGEINDIA,stock,Consumer Durables,194614529,hourly
+LICHSGFIN,LICHSGFIN,stock,Financial Services,511233,daily
+LTFOODS,LTFOODS,stock,Fast Moving Consumer Goods,3536897,daily
+LTM,LTM,stock,Information Technology,4561409,daily
+LT,LT,stock,Construction,2939649,daily
+LAURUSLABS,LAURUSLABS,stock,Healthcare,4923905,daily
+LEMONTREE,LEMONTREE,stock,Consumer Services,667137,daily
+LENSKART,LENSKART,stock,Consumer Services,194458881,hourly
+LICI,LICI,stock,Financial Services,2426881,daily
+LINDEINDIA,LINDEINDIA,stock,Chemicals,416513,daily
+LLOYDSME,LLOYDSME,stock,Metals & Mining,4432129,daily
+LODHA,LODHA,stock,Realty,824321,daily
+LUPIN,LUPIN,stock,Healthcare,2672641,daily
+MMTC,MMTC,stock,Services,4596993,daily
+MRF,MRF,stock,Automobile and Auto Components,582913,daily
+MTARTECH,MTARTECH,stock,Capital Goods,693505,daily
+MGL,MGL,stock,Oil Gas & Consumable Fuels,4488705,daily
+M&MFIN,M&MFIN,stock,Financial Services,3400961,daily
+M&M,M&M,stock,Automobile and Auto Components,519937,daily
+MANAPPURAM,MANAPPURAM,stock,Financial Services,4879617,daily
+MRPL,MRPL,stock,Oil Gas & Consumable Fuels,584449,daily
+MANKIND,MANKIND,stock,Healthcare,3937281,daily
+MARICO,MARICO,stock,Fast Moving Consumer Goods,1041153,daily
+MARUTI,MARUTI,stock,Automobile and Auto Components,2815745,daily
+MFSL,MFSL,stock,Financial Services,548353,daily
+MAXHEALTH,MAXHEALTH,stock,Healthcare,5728513,daily
+MAZDOCK,MAZDOCK,stock,Capital Goods,130305,daily
+MEESHO,MEESHO,stock,Consumer Services,194618625,hourly
+MINDACORP,MINDACORP,stock,Automobile and Auto Components,6629633,daily
+MSUMI,MSUMI,stock,Automobile and Auto Components,2200577,daily
+MOTILALOFS,MOTILALOFS,stock,Financial Services,3826433,daily
+MPHASIS,MPHASIS,stock,Information Technology,1152769,daily
+MCX,MCX,stock,Financial Services,7982337,daily
+MUTHOOTFIN,MUTHOOTFIN,stock,Financial Services,6054401,daily
+NATCOPHARM,NATCOPHARM,stock,Healthcare,1003009,daily
+NBCC,NBCC,stock,Construction,8042241,daily
+NCC,NCC,stock,Construction,593665,daily
+NHPC,NHPC,stock,Power,4454401,daily
+NLCINDIA,NLCINDIA,stock,Power,2197761,daily
+NMDC,NMDC,stock,Metals & Mining,3924993,daily
+NSLNISP,NSLNISP,stock,Metals & Mining,3630081,daily
+NTPCGREEN,NTPCGREEN,stock,Power,6957057,daily
+NTPC,NTPC,stock,Power,2977281,daily
+NH,NH,stock,Healthcare,3031041,daily
+NATIONALUM,NATIONALUM,stock,Metals & Mining,1629185,daily
+NAVA,NAVA,stock,Power,1027585,daily
+NAVINFLUOR,NAVINFLUOR,stock,Chemicals,3756033,daily
+NESTLEIND,NESTLEIND,stock,Fast Moving Consumer Goods,4598529,daily
+NETWEB,NETWEB,stock,Information Technology,4462849,daily
+NEULANDLAB,NEULANDLAB,stock,Healthcare,615937,daily
+NAM-INDIA,NAM-INDIA,stock,Financial Services,91393,daily
+NUVAMA,NUVAMA,stock,Financial Services,4792577,daily
+NUVOCO,NUVOCO,stock,Construction Materials,1389057,daily
+OBEROIRLTY,OBEROIRLTY,stock,Realty,5181953,daily
+ONGC,ONGC,stock,Oil Gas & Consumable Fuels,633601,daily
+OIL,OIL,stock,Oil Gas & Consumable Fuels,4464129,daily
+OLAELEC,OLAELEC,stock,Automobile and Auto Components,6342913,daily
+OLECTRA,OLECTRA,stock,Automobile and Auto Components,2723073,daily
+PAYTM,PAYTM,stock,Financial Services,1716481,daily
+ONESOURCE,ONESOURCE,stock,Healthcare,7481345,daily
+OFSS,OFSS,stock,Information Technology,2748929,daily
+POLICYBZR,POLICYBZR,stock,Financial Services,1703937,daily
+PCBL,PCBL,stock,Chemicals,678145,daily
+PGEL,PGEL,stock,Consumer Durables,6491649,daily
+PIIND,PIIND,stock,Chemicals,6191105,daily
+PNBHOUSING,PNBHOUSING,stock,Financial Services,4840449,daily
+PTCIL,PTCIL,stock,Capital Goods,4270593,daily
+PVRINOX,PVRINOX,stock,Media Entertainment & Publication,3365633,daily
+PAGEIND,PAGEIND,stock,Textiles,3689729,daily
+PARADEEP,PARADEEP,stock,Chemicals,2493697,daily
+PATANJALI,PATANJALI,stock,Fast Moving Consumer Goods,4359425,daily
+PERSISTENT,PERSISTENT,stock,Information Technology,4701441,daily
+PETRONET,PETRONET,stock,Oil Gas & Consumable Fuels,2905857,daily
+PHOENIXLTD,PHOENIXLTD,stock,Realty,3725313,daily
+PWL,PWL,stock,Consumer Services,194489089,hourly
+PIDILITIND,PIDILITIND,stock,Chemicals,681985,daily
+PINELABS,PINELABS,stock,Financial Services,194513921,hourly
+PIRAMALFIN,PIRAMALFIN,stock,Financial Services,194445057,hourly
+PPLPHARMA,PPLPHARMA,stock,Healthcare,2962177,daily
+POLYMED,POLYMED,stock,Healthcare,6583809,daily
+POLYCAB,POLYCAB,stock,Capital Goods,2455041,daily
+POONAWALLA,POONAWALLA,stock,Financial Services,2919169,daily
+PFC,PFC,stock,Financial Services,3660545,daily
+POWERGRID,POWERGRID,stock,Power,3834113,daily
+PREMIERENE,PREMIERENE,stock,Capital Goods,6412545,daily
+PRESTIGE,PRESTIGE,stock,Realty,5197313,daily
+PFOCUS,PFOCUS,stock,Media Entertainment & Publication,3454977,daily
+PRIVISCL,PRIVISCL,stock,Chemicals,2259201,daily
+PNB,PNB,stock,Financial Services,2730497,daily
+RRKABEL,RRKABEL,stock,Capital Goods,4752897,daily
+RBLBANK,RBLBANK,stock,Financial Services,4708097,daily
+RECLTD,RECLTD,stock,Financial Services,3930881,daily
+RHIM,RHIM,stock,Capital Goods,7977729,daily
+RITES,RITES,stock,Construction,962817,daily
+RADICO,RADICO,stock,Fast Moving Consumer Goods,2813441,daily
+RVNL,RVNL,stock,Construction,2445313,daily
+RAILTEL,RAILTEL,stock,Telecommunication,622337,daily
+RAINBOW,RAINBOW,stock,Healthcare,2408449,daily
+RKFORGE,RKFORGE,stock,Automobile and Auto Components,2921217,daily
+REDINGTON,REDINGTON,stock,Services,3649281,daily
+RELIANCE,RELIANCE,stock,Oil Gas & Consumable Fuels,738561,daily
+RPOWER,RPOWER,stock,Power,3906305,daily
+RUBICON,RUBICON,stock,Healthcare,194384897,hourly
+SBICARD,SBICARD,stock,Financial Services,4600577,daily
+SBILIFE,SBILIFE,stock,Financial Services,5582849,daily
+SJVN,SJVN,stock,Power,4834049,daily
+SHRIPISTON,SHRIPISTON,stock,Automobile and Auto Components,4399617,daily
+SRF,SRF,stock,Chemicals,837889,daily
+SAGILITY,SAGILITY,stock,Information Technology,6925313,daily
+SAILIFE,SAILIFE,stock,Healthcare,7126785,daily
+SAMMAANCAP,SAMMAANCAP,stock,Financial Services,7712001,daily
+MOTHERSON,MOTHERSON,stock,Automobile and Auto Components,1076225,daily
+SANSERA,SANSERA,stock,Automobile and Auto Components,1472257,daily
+SARDAEN,SARDAEN,stock,Metals & Mining,4546049,daily
+SCHAEFFLER,SCHAEFFLER,stock,Automobile and Auto Components,258817,daily
+SCHNEIDER,SCHNEIDER,stock,Capital Goods,7995905,daily
+SCI,SCI,stock,Services,780289,daily
+SHREECEM,SHREECEM,stock,Construction Materials,794369,daily
+SHRIRAMFIN,SHRIRAMFIN,stock,Financial Services,1102337,daily
+SHYAMMETL,SHYAMMETL,stock,Capital Goods,1201409,daily
+ENRIN,ENRIN,stock,Capital Goods,193758977,hourly
+SIEMENS,SIEMENS,stock,Capital Goods,806401,daily
+SIGNATURE,SIGNATURE,stock,Realty,4798209,daily
+SOBHA,SOBHA,stock,Realty,3539457,daily
+SOLARINDS,SOLARINDS,stock,Chemicals,3412993,daily
+SONACOMS,SONACOMS,stock,Automobile and Auto Components,1199105,daily
+STARHEALTH,STARHEALTH,stock,Financial Services,1813249,daily
+SBIN,SBIN,stock,Financial Services,779521,daily
+SAIL,SAIL,stock,Metals & Mining,758529,daily
+SUMICHEM,SUMICHEM,stock,Chemicals,4378881,daily
+SUNPHARMA,SUNPHARMA,stock,Healthcare,857857,daily
+SUNTV,SUNTV,stock,Media Entertainment & Publication,3431425,daily
+SUNDARMFIN,SUNDARMFIN,stock,Financial Services,854785,daily
+SUPREMEIND,SUPREMEIND,stock,Capital Goods,860929,daily
+SUZLON,SUZLON,stock,Capital Goods,3076609,daily
+SWANCORP,SWANCORP,stock,Chemicals,6936321,daily
+SWIGGY,SWIGGY,stock,Consumer Services,6928897,daily
+SYNGENE,SYNGENE,stock,Healthcare,2622209,daily
+SYRMA,SYRMA,stock,Capital Goods,2763009,daily
+TBOTEK,TBOTEK,stock,Consumer Services,6077441,daily
+TDPOWERSYS,TDPOWERSYS,stock,Capital Goods,6445569,daily
+TVSMOTOR,TVSMOTOR,stock,Automobile and Auto Components,2170625,daily
+TATACAP,TATACAP,stock,Financial Services,194371841,hourly
+TATACHEM,TATACHEM,stock,Chemicals,871681,daily
+TATACOMM,TATACOMM,stock,Telecommunication,952577,daily
+TCS,TCS,stock,Information Technology,2953217,daily
+TATACONSUM,TATACONSUM,stock,Fast Moving Consumer Goods,878593,daily
+TATAELXSI,TATAELXSI,stock,Information Technology,873217,daily
+TATAINVEST,TATAINVEST,stock,Financial Services,414977,daily
+TMCV,TMCV,stock,Capital Goods,194504193,hourly
+TMPV,TMPV,stock,Automobile and Auto Components,884737,daily
+TATAPOWER,TATAPOWER,stock,Power,877057,daily
+TATASTEEL,TATASTEEL,stock,Metals & Mining,895745,daily
+TATATECH,TATATECH,stock,Information Technology,5195009,daily
+TTML,TTML,stock,Telecommunication,2292225,daily
+TECHM,TECHM,stock,Information Technology,3465729,daily
+TECHNOE,TECHNOE,stock,Construction,1649921,daily
+TEGA,TEGA,stock,Capital Goods,1818881,daily
+TEJASNET,TEJASNET,stock,Telecommunication,5409537,daily
+TENNIND,TENNIND,stock,Automobile and Auto Components,194529281,hourly
+THANGAMAYL,THANGAMAYL,stock,Consumer Durables,4638209,daily
+NIACL,NIACL,stock,Financial Services,102145,daily
+RAMCOCEM,RAMCOCEM,stock,Construction Materials,523009,daily
+THERMAX,THERMAX,stock,Capital Goods,889601,daily
+TIMKEN,TIMKEN,stock,Capital Goods,3634689,daily
+TITAGARH,TITAGARH,stock,Capital Goods,3945985,daily
+TITAN,TITAN,stock,Consumer Durables,897537,daily
+TORNTPHARM,TORNTPHARM,stock,Healthcare,900609,daily
+TORNTPOWER,TORNTPOWER,stock,Power,3529217,daily
+TARIL,TARIL,stock,Capital Goods,3884545,daily
+TRENT,TRENT,stock,Consumer Services,502785,daily
+TRIDENT,TRIDENT,stock,Textiles,2479361,daily
+TRITURBINE,TRITURBINE,stock,Capital Goods,6549505,daily
+TIINDIA,TIINDIA,stock,Automobile and Auto Components,79873,daily
+UCOBANK,UCOBANK,stock,Financial Services,2873089,daily
+UNOMINDA,UNOMINDA,stock,Automobile and Auto Components,3623425,daily
+UPL,UPL,stock,Chemicals,2889473,daily
+UTIAMC,UTIAMC,stock,Financial Services,134913,daily
+ULTRACEMCO,ULTRACEMCO,stock,Construction Materials,2952193,daily
+UNIONBANK,UNIONBANK,stock,Financial Services,2752769,daily
+UBL,UBL,stock,Fast Moving Consumer Goods,4278529,daily
+UNITDSPR,UNITDSPR,stock,Fast Moving Consumer Goods,2674433,daily
+USHAMART,USHAMART,stock,Capital Goods,2263041,daily
+VTL,VTL,stock,Textiles,530689,daily
+VBL,VBL,stock,Fast Moving Consumer Goods,4843777,daily
+VEDL,VEDL,stock,Metals & Mining,784129,daily
+VIJAYA,VIJAYA,stock,Healthcare,1429761,daily
+VMM,VMM,stock,Consumer Services,7160065,daily
+IDEA,IDEA,stock,Telecommunication,3677697,daily
+VOLTAS,VOLTAS,stock,Consumer Durables,951809,daily
+WAAREEENER,WAAREEENER,stock,Capital Goods,6632193,daily
+WELCORP,WELCORP,stock,Capital Goods,3026177,daily
+WELSPUNLIV,WELSPUNLIV,stock,Textiles,2880769,daily
+WHIRLPOOL,WHIRLPOOL,stock,Consumer Durables,4610817,daily
+WIPRO,WIPRO,stock,Information Technology,969473,daily
+WOCKPHARMA,WOCKPHARMA,stock,Healthcare,1921537,daily
+YESBANK,YESBANK,stock,Financial Services,3050241,daily
+ZFCVINDIA,ZFCVINDIA,stock,Automobile and Auto Components,4330241,daily
+ZEEL,ZEEL,stock,Media Entertainment & Publication,975873,daily
+ZENTEC,ZENTEC,stock,Capital Goods,1922049,daily
+ZENSARTECH,ZENSARTECH,stock,Information Technology,275457,daily
+ZYDUSLIFE,ZYDUSLIFE,stock,Healthcare,2029825,daily
+ZYDUSWELL,ZYDUSWELL,stock,Fast Moving Consumer Goods,4514561,daily
+ECLERX,ECLERX,stock,Services,3885825,daily
